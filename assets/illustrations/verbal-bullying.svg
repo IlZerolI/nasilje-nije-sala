@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="verbalTitle verbalDesc">
+  <title id="verbalTitle">Verbalno nasilje</title>
+  <desc id="verbalDesc">Ilustracija verbalnog nasilja kroz govorne bublje koje lefti negativne simbole, predstavljajući štetne riječi.</desc>
+  <defs>
+    <linearGradient id="verbGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101827"/>
+      <stop offset="100%" stop-color="#172338"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="10"/>
+      <feOffset dx="0" dy="6" result="offsetblur"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.12"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#verbGrad)"/>
+  <circle cx="350" cy="280" r="100" fill="#c0392b" opacity="0.12"/>
+  <circle cx="50" cy="20" r="80" fill="#5476A8" opacity="0.08"/>
+  
+  <g filter="url(#shadow)">
+    <!-- Figure looking down, sad -->
+    <g transform="translate(200, 170)">
+      <circle cx="0" cy="-20" r="26" fill="#d9a066"/>
+      <path d="M-10,-35 Q0,-25 10,-35" fill="none" stroke="#2d1b10" stroke-width="2" stroke-linecap="round"/>
+      <path d="M-6,-28 Q0,-20 6,-28" fill="none" stroke="#2d1b10" stroke-width="2" stroke-linecap="round"/>
+      <path d="M-20,15 Q0,35 20,15" fill="none" stroke="#101827" stroke-width="14" stroke-linecap="round"/>
+      <path d="M-25,30 Q-45,65 -35,100" fill="none" stroke="#d9a066" stroke-width="12" stroke-linecap="round"/>
+      <path d="M25,30 Q45,65 35,100" fill="none" stroke="#d9a066" stroke-width="12" stroke-linecap="round"/>
+    </g>
+  </g>
+  
+  <!-- Speech bubbles with negative symbols -->
+  <g transform="translate(80, 90)">
+    <path d="M20,10 Q0,10 0,20 L0,50 Q0,60 10,60 L50,60 Q60,60 60,50 L60,20 Q60,10 50,10 Z" fill="#FFFFFF"/>
+    <text x="25" y="35" font-family="Inter, sans-serif" font-size="14" fill="#101827" font-weight="700">✕</text>
+  </g>
+  <g transform="translate(290, 70)">
+    <path d="M20,10 Q0,10 0,20 L0,50 Q0,60 10,60 L50,60 Q60,60 60,50 L60,20 Q60,10 50,10 Z" fill="#FFFFFF"/>
+    <text x="28" y="35" font-family="Inter, sans-serif" font-size="14" fill="#101827" font-weight="700">!</text>
+  </g>
+  <g transform="translate(180, 130)">
+    <path d="M20,10 Q0,10 0,20 L0,50 Q0,60 10,60 L50,60 Q60,60 60,50 L60,20 Q60,10 50,10 Z" fill="#c0392b"/>
+    <text x="25" y="35" font-family="Inter, sans-serif" font-size="14" fill="#FFFFFF" font-weight="700">?</text>
+  </g>
+  
+  <!-- Words fading out -->
+  <text x="60" y="220" font-family="Inter, sans-serif" font-size="16" fill="#5476A8" opacity="0.6">riječi</text>
+  <text x="140" y="200" font-family="Inter, sans-serif" font-size="16" fill="#75C8D6" opacity="0.5">tuge</text>
+  <text x="260" y="240" font-family="Inter, sans-serif" font-size="16" fill="#c0392b" opacity="0.7">povreda</text>
+  
+  <!-- Decorative -->
+  <circle cx="360" cy="50" r="8" fill="#75C8D6" opacity="0.4"/>
+  <circle cx="40" cy="270" r="7" fill="#5476A8" opacity="0.3"/>
+</svg>

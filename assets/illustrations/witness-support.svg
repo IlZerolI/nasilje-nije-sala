@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="witnessTitle witnessDesc">
+  <title id="witnessTitle">Svjedok podrške</title>
+  <desc id="witnessDesc">Ilustracija svjedoka koji pruža podršku - jedna figura dolazi k drugoj koja je tužna, kao znak solidarnosti.</desc>
+  <defs>
+    <linearGradient id="witGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#101827"/>
+      <stop offset="100%" stop-color="#172338"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="10"/>
+      <feOffset dx="0" dy="6" result="offsetblur"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.12"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="400" height="300" fill="url(#witGrad)"/>
+  <circle cx="350" cy="280" r="100" fill="#75C8D6" opacity="0.12"/>
+  <circle cx="50" cy="20" r="80" fill="#5476A8" opacity="0.08"/>
+  
+  <!-- Figure sitting, sad (left) -->
+  <g filter="url(#shadow)">
+    <g transform="translate(110, 180)">
+      <circle cx="0" cy="-20" r="24" fill="#d9a066"/>
+      <path d="M-8,-35 Q0,-28 8,-35" fill="none" stroke="#2d1b10" stroke-width="2" stroke-linecap="round"/>
+      <path d="M-6,-30 Q0,-24 6,-30" fill="none" stroke="#2d1b10" stroke-width="2" stroke-linecap="round"/>
+      <path d="M-20,15 Q0,35 20,15" fill="none" stroke="#101827" stroke-width="14" stroke-linecap="round"/>
+      <path d="M-25,30 Q-45,65 -35,100" fill="none" stroke="#d9a066" stroke-width="12" stroke-linecap="round"/>
+      <path d="M25,30 Q45,65 35,100" fill="none" stroke="#d9a066" stroke-width="12" stroke-linecap="round"/>
+    </g>
+  </g>
+  
+  <!-- Figure approaching with support (right) -->
+  <g filter="url(#shadow)">
+    <g transform="translate(290, 170)">
+      <circle cx="0" cy="-20" r="24" fill="#f5e6d3"/>
+      <path d="M-28,10 Q0,35 28,10" fill="none" stroke="#101827" stroke-width="14" stroke-linecap="round"/>
+      <!-- Arm reaching out -->
+      <path d="M-35,25 Q-60,50 -70,80" fill="none" stroke="#f5e6d3" stroke-width="12" stroke-linecap="round"/>
+      <circle cx="-70" cy="80" r="9" fill="#f5e6d3"/>
+      <!-- Body -->
+      <path d="M-28,35 Q0,60 28,35" fill="none" stroke="#101827" stroke-width="14" stroke-linecap="round"/>
+    </g>
+  </g>
+  
+  <!-- Heart between them -->
+  <g transform="translate(200, 140)">
+    <path d="M-12,-8 Q-16,-4 -12,0 Q-8,4 -4,8 Q0,12 4,8 Q8,4 12,0 Q16,-4 12,-8 Q8,-4 0,-4 Q-8,-4 -12,-8 Z" fill="#c0392b" opacity="0.9"/>
+    <circle cx="-6" cy="-6" r="3" fill="#FFFFFF" opacity="0.3"/>
+    <circle cx="6" cy="-6" r="3" fill="#FFFFFF" opacity="0.3"/>
+  </g>
+  
+  <!-- Sparkles / support indicators -->
+  <g transform="translate(240, 100)">
+    <circle cx="0" cy="0" r="5" fill="#75C8D6"/>
+    <circle cx="8" cy="0" r="3" fill="#5476A8"/>
+    <circle cx="-8" cy="0" r="3" fill="#5476A8"/>
+  </g>
+  <g transform="translate(160, 90)">
+    <circle cx="0" cy="0" r="4" fill="#75C8D6" opacity="0.7"/>
+  </g>
+  
+  <circle cx="360" cy="50" r="6" fill="#75C8D6" opacity="0.4"/>
+  <circle cx="40" cy="270" r="5" fill="#5476A8" opacity="0.3"/>
+</svg>
