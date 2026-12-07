@@ -200,7 +200,6 @@ section { padding: var(--section-padding) 0; position: relative; isolation: isol
 .nav-overlay { position: fixed; inset: 0; z-index: 299; background: rgba(16, 24, 39, 0.3); opacity: 0; pointer-events: none; transition: opacity var(--duration-normal) var(--ease); backdrop-filter: blur(2px); }
 .nav-overlay.visible { opacity: 1; pointer-events: auto; }
 @media (max-width: 1200px) {
-  .site-header > .container > .nav-cta { display: none; }
   .nav { display: flex; align-items: center; }
   .mobile-menu-btn { display: flex; position: relative; z-index: 301; }
   .nav-list {
